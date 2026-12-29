@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple responsive static website for AWS S3 hosting practice.">
+  <title>CloudStart — Static Website Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">CloudStart<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR FIRST CLOUD DEPLOYMENT</p>
+        <h1>Simple ideas.<br><span>Built for the cloud.</span></h1>
+        <p class="intro">A clean, responsive static website ready to deploy on Amazon S3 and deliver through CloudFront.</p>
+        <a class="button" href="#about">Explore the site</a>
+      </div>
+      <div class="hero-card" aria-label="Deployment status illustration">
+        <div class="card-top"><span></span><span></span><span></span></div>
+        <div class="cloud-icon">☁</div>
+        <p class="status">STATIC SITE</p>
+        <h2>Ready to deploy</h2>
+        <div class="status-line"><span></span> HTML · CSS · JavaScript</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">ABOUT THIS PROJECT</p>
+      <h2>Your S3 hosting practice site</h2>
+      <p>This sample project contains static files only. Upload the folder to an S3 bucket, configure access, and test your deployment in a browser.</p>
+    </section>
+
+    <section class="features" id="features">
+      <article class="feature">
+        <div class="feature-icon">01</div>
+        <h3>Lightweight</h3>
+        <p>No framework, build step, or server-side runtime required.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">02</div>
+        <h3>Responsive</h3>
+        <p>Layouts adapt to desktop, tablet, and mobile screens.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">03</div>
+        <h3>Cloud ready</h3>
+        <p>Suitable for an S3 website endpoint or private S3 with CloudFront.</p>
+      </article>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">NEXT STEP</p>
+      <h2>Deploy it to AWS.</h2>
+      <p>Upload these files to your S3 bucket and make this page live.</p>
+      <a class="button button-light" href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html" target="_blank" rel="noopener noreferrer">Read AWS guide</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> CloudStart</span>
+    <span>Static website demo for AWS S3 practice</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
